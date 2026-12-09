@@ -1,7 +1,1 @@
-# NUVORQIA mail platform — deploy build for Render
-
-Pre-built Nitro Node server (`.output`) plus a Dockerfile.
-Render builds the image and runs `node .output/server/index.mjs`.
-
-The server reads `SUPABASE_URL` and `SUPABASE_PUBLISHABLE_KEY` from `.env`.
-Both values are public (already inside the browser bundle). No admin or service key is included.
+IyBOVVZPUlFJQSBtYWlsIHBsYXRmb3JtIOKAlCBkZXBsb3kgYnVpbGQgZm9yIFJlbmRlcgoKUHJlLWJ1aWx0IE5pdHJvIE5vZGUgc2VydmVyIChgLm91dHB1dGApIHBsdXMgYSBEb2NrZXJmaWxlLgpSZW5kZXIgYnVpbGRzIHRoZSBpbWFnZSBhbmQgcnVucyBgbm9kZSAub3V0cHV0L3NlcnZlci9pbmRleC5tanNgLgoKVGhlIHNlcnZlciByZWFkcyBgU1VQQUJBU0VfVVJMYCBhbmQgYFNVUEFCQVNFX1BVQkxJU0hBQkxFX0tFWWAgZnJvbSBgLmVudmAuCkJvdGggdmFsdWVzIGFyZSBwdWJsaWMgKGFscmVhZHkgaW5zaWRlIHRoZSBicm93c2VyIGJ1bmRsZSkuIE5vIGFkbWluIG9yIHNlcnZpY2Uga2V5IGlzIGluY2x1ZGVkLgo=

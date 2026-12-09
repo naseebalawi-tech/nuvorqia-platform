@@ -1,1 +1,7 @@
-RlJPTSBub2RlOjIyLWFscGluZQpXT1JLRElSIC9hcHAKQ09QWSAub3V0cHV0IC4vLm91dHB1dApDT1BZIC5lbnYgLi8uZW52CkVOViBOT0RFX0VOVj1wcm9kdWN0aW9uCkVYUE9TRSA4MDgwCkNNRCBbIm5vZGUiLCAiLS1lbnYtZmlsZS1pZi1leGlzdHM9LmVudiIsICIub3V0cHV0L3NlcnZlci9pbmRleC5tanMiXQo=
+FROM node:22-alpine
+WORKDIR /app
+COPY app.tar.gz /tmp/app.tar.gz
+RUN tar -xzf /tmp/app.tar.gz -C /app && rm /tmp/app.tar.gz
+ENV NODE_ENV=production
+EXPOSE 8080
+CMD ["node", "--env-file-if-exists=.env", ".output/server/index.mjs"]

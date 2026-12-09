@@ -1,1 +1,6 @@
-c2VydmljZXM6CiAgLSB0eXBlOiB3ZWIKICAgIG5hbWU6IG51dm9ycWlhLW1haWwtcGxhdGZvcm0KICAgIHJ1bnRpbWU6IGRvY2tlcgogICAgZG9ja2VyZmlsZVBhdGg6IC4vRG9ja2VyZmlsZQogICAgcGxhbjogZnJlZQo=
+services:
+  - type: web
+    name: nuvorqia-mail-platform
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: starter
